@@ -1,3 +1,3 @@
 * [[Home]] - general stuff
-* [[Another page]] - nothing yet
-* [[Dead link]]
+* [[ Another page  ]] - nothing yet
+* [[ Dead link ]]
